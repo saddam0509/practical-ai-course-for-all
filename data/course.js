@@ -90,7 +90,7 @@
       {i: "✎", t: {en: "Everyone who uses AI", bn: "যারাই AI ব্যবহার করেন"}, d: {en: "Students, teachers, office staff, shop owners, parents. No coding needed.", bn: "ছাত্রছাত্রী, শিক্ষক, অফিসকর্মী, দোকান মালিক, অভিভাবক। কোডিং জানার দরকার নেই।"}, p: {en: "Start with Parts 1 and 2.", bn: "শুরু করুন পর্ব ১ আর ২ দিয়ে।"}},
       {i: "{ }", t: {en: "Students who code", bn: "কোড করেন এমন শিক্ষার্থী"}, d: {en: "CSE and IT students who want their first job and need more than AI-made code.", bn: "সিএসই আর আইটির শিক্ষার্থী, যারা প্রথম চাকরি খুঁজছেন, আর জানেন যে শুধু AI দিয়ে কোড বানাতে পারলেই চলবে না।"}, p: {en: "Do Parts 1 and 2, pass the basics test, then Part 3.", bn: "পর্ব ১ আর ২ শেষ করুন, বেসিক টেস্টে পাস করুন, তারপর পর্ব ৩।"}},
       {i: "⚙", t: {en: "Working developers and teams", bn: "কর্মরত ডেভেলপার আর টিম"}, d: {en: "People who already use coding agents and want fewer surprises in review and production.", bn: "যারা এর মধ্যেই কোডিং এজেন্ট ব্যবহার করছেন, আর রিভিউ ও প্রোডাকশনে কম ঝামেলা চান।"}, p: {en: "Jump into Part 3. The basics test takes ten minutes.", bn: "সরাসরি পর্ব ৩-এ চলে যান। বেসিক টেস্টে লাগে দশ মিনিট।"}},
-      {i: "☰", t: {en: "Teachers and trainers", bn: "শিক্ষক আর প্রশিক্ষক"}, d: {en: "Run it in class or as a workshop. Discussion questions and a facilitator guide are built in.", bn: "ক্লাসে বা কর্মশালায় চালাতে পারবেন। আলোচনার প্রশ্ন আর পরিচালনার গাইড ভেতরেই আছে।"}, p: {en: "Open the workshop guide at the bottom of this page.", bn: "এই পেজের একদম নিচে কর্মশালার গাইড পাবেন।"}}
+      {i: "☰", t: {en: "Teachers and trainers", bn: "শিক্ষক আর প্রশিক্ষক"}, d: {en: "Run it in class or as a workshop. Discussion questions and a facilitator guide are built in.", bn: "ক্লাসে বা কর্মশালায় চালাতে পারবেন। আলোচনার প্রশ্ন আর পরিচালনার গাইড ভেতরেই আছে।"}, p: {en: "Open the teacher guide", bn: "শিক্ষক গাইড দেখুন"}, act: "guide"}
     ]
   };
   h.diff = {
@@ -145,11 +145,24 @@
     alt: {en: "Photo of Md Saddam Hossain", bn: "মোঃ সাদ্দাম হোসেনের ছবি"},
     p: [
       {en: "Hi, I'm Sadi. I have worked in software for more than 12 years, and I now build AI-based solutions at a software company. While hiring developers, I kept meeting people whose AI tools were stronger than their basics. I made this course so anyone can close that gap, and I keep it free.", bn: "আমি সাদি। ১২ বছরেরও বেশি সময় ধরে সফটওয়্যার নিয়ে কাজ করছি, এখন একটা সফটওয়্যার কোম্পানিতে AI-ভিত্তিক সমাধান বানাচ্ছি। ডেভেলপার নিয়োগ দিতে গিয়ে বারবার দেখেছি, অনেকের হাতে AI টুল দারুণ, কিন্তু বেসিক নড়বড়ে। সেই ফাঁকটা পূরণ করতেই এই কোর্স বানিয়েছি, আর সবার জন্য ফ্রি রেখেছি।"},
-      {en: "Have feedback or an opinion to share, or want to use the course with your class or team? Send me a message on LinkedIn.", bn: "কোর্স নিয়ে কোনো মতামত বা পরামর্শ থাকলে, কিংবা ক্লাসে বা অফিসের টিমে কোর্সটা চালাতে চাইলে LinkedIn-এ একটা মেসেজ দিন।"}
     ],
+    contact: {en: "Have feedback or an opinion to share? Send me a message on {link}.", bn: "কোর্স নিয়ে কোনো মতামত বা পরামর্শ থাকলে {link}-এ একটা মেসেজ দিন।"},
+    linkText: "LinkedIn",
     url: "https://www.linkedin.com/in/md-saddam-hossain-05091991/",
-    btn: {en: "Message me on LinkedIn", bn: "LinkedIn-এ মেসেজ দিন"},
     newtab: {en: "(opens in a new tab)", bn: "(নতুন ট্যাবে খুলবে)"}
+  };
+  h.footer = {
+    tagline: {en: "A free, open-source course in English and Bangla.", bn: "বাংলা আর ইংরেজিতে একটা ফ্রি, ওপেন সোর্স কোর্স।"},
+    osH: {en: "Open source", bn: "ওপেন সোর্স"},
+    osP: {en: "All the code and every lesson are on GitHub. Read them, suggest a fix, or use them in your own class.", bn: "কোর্সের সব কোড আর প্রতিটা অধ্যায় GitHub-এ খোলা আছে। চাইলে পড়ে দেখুন, কোনো ভুল ঠিক করার প্রস্তাব দিন, কিংবা নিজের ক্লাসে কাজে লাগান।"},
+    repo: "https://github.com/saddam0509/practical-ai-course-for-all",
+    repoName: "saddam0509/practical-ai-course-for-all",
+    gh: {en: "View on GitHub", bn: "GitHub-এ দেখুন"},
+    contribute: {en: "How to contribute", bn: "কীভাবে অবদান রাখবেন"},
+    issue: {en: "Report a problem", bn: "সমস্যা জানান"},
+    linksH: {en: "Links", bn: "লিংক"},
+    license: {en: "Code: {mit}. Lessons: {cc}.", bn: "কোড: {mit}। অধ্যায়গুলো: {cc}।"},
+    madeBy: {en: "Made by Md Saddam Hossain", bn: "বানিয়েছেন মোঃ সাদ্দাম হোসেন"}
   };
 
   D.parts = [

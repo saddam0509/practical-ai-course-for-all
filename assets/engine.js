@@ -326,13 +326,32 @@
   };
 
   /* ---------- home, final, certificate, guide ---------- */
+  /* text with {key} slots turned into links that open in a new tab; text is already escaped */
+  function extLink(html, links, newtab) {
+    return html.replace(/\{(\w+)\}/g, function (m, k) {
+      var l = links[k]; if (!l) return m;
+      return '<a href="' + esc(l[0]) + '" target="_blank" rel="noopener noreferrer">' + esc(l[1]) + (newtab ? '<span class="vh"> ' + T(newtab) + "</span>" : "") + "</a>";
+    });
+  }
+  var GH_ICON = '<svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>';
+  function footerV() {
+    var h = D.home, f = h.footer; if (!f) return "";
+    var nt = h.about && h.about.newtab;
+    function a(href, txt) { return '<a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">' + txt + (nt ? '<span class="vh"> ' + T(nt) + "</span>" : "") + "</a>"; }
+    var lic = extLink(TB(f.license), {mit: [f.repo + "/blob/main/LICENSE", "MIT"], cc: [f.repo + "/blob/main/LICENSE-CONTENT.md", "CC BY-SA 4.0"]}, nt);
+    return '<footer class="site-foot noprint"><div class="wrap sf-grid">' +
+      '<div class="sf-about"><button class="brand" data-act="home">' + T(U.title) + '</button><p>' + T(f.tagline) + '</p><p class="sf-soft">' + T(h.foot) + "</p></div>" +
+      '<div class="sf-os"><h2>' + T(f.osH) + "</h2><p>" + T(f.osP) + '</p><a class="gh-card" href="' + esc(f.repo) + '" target="_blank" rel="noopener noreferrer">' + GH_ICON + '<span><b>' + T(f.gh) + "</b><small>" + esc(f.repoName) + "</small></span>" + (nt ? '<span class="vh"> ' + T(nt) + "</span>" : "") + "</a></div>" +
+      '<div class="sf-links"><h2>' + T(f.linksH) + "</h2><ul><li>" + a(f.repo + "/blob/main/CONTRIBUTING.md", T(f.contribute)) + "</li><li>" + a(f.repo + "/issues", T(f.issue)) + "</li><li>" + a(h.about.url, "LinkedIn") + "</li></ul></div>" +
+      '</div><div class="wrap sf-bottom"><span>' + lic + "</span><span>" + T(f.madeBy) + "</span></div></footer>";
+  }
   function homeExtra(h, where) {
     function list(a) { return "<ul>" + a.map(function (x) { return "<li>" + TB(x) + "</li>"; }).join("") + "</ul>"; }
     if (where === "top") {
       var out = "";
       if (h.why) out += '<section class="band why"><div class="wrap"><h2>' + T(h.why.h) + '</h2><div class="whyg"><div class="whyt">' + paras(h.why.p) + '</div><div class="whyq"><p>' + T(h.why.quote) + "</p><span>" + T(h.why.by) + "</span></div></div></div></section>";
       if (h.walk && A.walk) out += '<section class="band alt"><div class="wrap"><h2>' + T(h.walk.h) + '</h2><p class="cap">' + T(h.walk.p) + '</p><div class="walkw" id="walkanim">' + A.walk.html(h.walk, H) + "</div></div></section>";
-      if (h.forWho) out += '<section class="band"><div class="wrap"><h2>' + T(h.forWho.h) + '</h2><div class="fw">' + h.forWho.c.map(function (c) { return '<div class="fwc"><span class="fwi" aria-hidden="true">' + esc(c.i) + "</span><h3>" + T(c.t) + "</h3><p>" + T(c.d) + '</p><p class="fwp">' + T(c.p) + "</p></div>"; }).join("") + "</div></div></section>";
+      if (h.forWho) out += '<section class="band"><div class="wrap"><h2>' + T(h.forWho.h) + '</h2><div class="fw">' + h.forWho.c.map(function (c) { return '<div class="fwc"><span class="fwi" aria-hidden="true">' + esc(c.i) + "</span><h3>" + T(c.t) + "</h3><p>" + T(c.d) + '</p><p class="fwp">' + (c.act ? '<button class="linkbtn" data-act="' + esc(c.act) + '">' + T(c.p) + " →</button>" : T(c.p)) + "</p></div>"; }).join("") + "</div></div></section>";
       if (h.diff) out += '<section class="band alt"><div class="wrap"><h2>' + T(h.diff.h) + '</h2><div class="diff"><div class="dh"></div><div class="dh old">' + T(h.diff.old) + '</div><div class="dh new">' + T(h.diff.neu) + "</div>" + h.diff.rows.map(function (r) { return '<div class="dl">' + T(r[0]) + '</div><div class="dold">' + T(r[1]) + '</div><div class="dnew">' + T(r[2]) + "</div>"; }).join("") + "</div></div></section>";
       if (h.learnWhat) out += '<section class="band"><div class="wrap"><h2>' + T(h.learnWhat.h) + '</h2><div class="lw">' + h.learnWhat.c.map(function (c, i) { return '<div class="lwc"><span class="lwn">' + T(U.part) + " " + num(i + 1) + "</span><h3>" + T(c.t) + "</h3>" + list(c.l) + "</div>"; }).join("") + "</div></div></section>";
       return out;
@@ -342,8 +361,7 @@
     if (h.about) {
       var ab = h.about;
       var face = ab.photo ? '<img class="avatar" src="' + esc(ab.photo) + '" alt="' + T(ab.alt) + '" width="112" height="112" loading="lazy" decoding="async">' : '<div class="avatar" aria-hidden="true">' + esc(ab.initials) + "</div>";
-      var inIcon = '<svg class="li" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.05c.53-1 1.83-1.8 3.77-1.8 4.03 0 4.78 2.5 4.78 5.8v5.5h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6v4.98H9.5z"/></svg>';
-      b += '<section class="band alt"><div class="wrap"><div class="author"><div class="author-head">' + face + '<div><p class="tag">' + T(ab.tag) + "</p><h2>" + T(ab.name || ab.h) + "</h2>" + (ab.role ? '<p class="role">' + T(ab.role) + "</p>" : "") + "</div></div>" + '<div class="author-body">' + paras(ab.p) + '<a class="btn li-btn" href="' + esc(ab.url) + '" target="_blank" rel="noopener noreferrer">' + inIcon + "<span>" + T(ab.btn) + '</span><span class="vh">' + T(ab.newtab) + "</span></a></div></div></div></section>";
+      b += '<section class="band alt"><div class="wrap"><div class="author"><div class="author-head">' + face + '<div><p class="tag">' + T(ab.tag) + "</p><h2>" + T(ab.name || ab.h) + "</h2>" + (ab.role ? '<p class="role">' + T(ab.role) + "</p>" : "") + "</div></div>" + '<div class="author-body">' + paras(ab.p) + (ab.contact ? "<p>" + extLink(TB(ab.contact), {link: [ab.url, ab.linkText]}, ab.newtab) + "</p>" : "") + "</div></div></div></section>";
     }
     return b;
   }
@@ -384,8 +402,7 @@
       '<section class="band" id="map"><div class="wrap"><h2>' + T(h.mapHead) + '</h2><div class="cmap">' + map + '</div><p class="hint">' + T(h.mapNote) + "</p></div></section>" +
       '<section class="band alt"><div class="wrap"><h2>' + T(h.skillsHead) + '</h2><h3 class="skg">' + T(h.coreHead) + '</h3><div class="skills">' + skRow(CORE, 0) + '</div><h3 class="skg">' + T(h.buildHead) + '</h3><div class="skills">' + skRow(BUILD, 4) + "</div></div></section>" +
       '<section class="band"><div class="wrap"><h2>' + T(h.chaptersHead) + '</h2><p class="hint">' + T(h.chaptersNote) + "</p>" + parts + "</div></section>" +
-      homeExtra(h, "bottom") +
-      '<section class="band alt"><div class="wrap row"><button class="btn ghost" data-act="final">' + T(U.seeStyle) + '</button><button class="btn ghost" data-act="guide">' + T(U.guide) + '</button><button class="btn ghost" data-act="ws">' + T(wsMode ? U.wsOff : U.wsOn) + '</button></div><p class="hint wrap">' + T(h.foot) + "</p></section>";
+      homeExtra(h, "bottom");
   }
 
   /* ---------- basics test before Part 3 ---------- */
@@ -472,8 +489,8 @@
         (c.outline ? "<p><b>" + T(G.outline) + ":</b> " + TB(c.outline) + "</p>" : "") +
         (ch2 && ch2.discuss ? "<p><b>" + T(U.discussH) + ":</b></p><ol>" + ch2.discuss.map(function (x) { return "<li>" + TB(x) + "</li>"; }).join("") + "</ol>" : "") + "</details>";
     }).join("");
-    return "<h2>" + T(G.h) + "</h2>" + paras(G.p, "cap") + '<div class="learn"><h3>' + T(G.runH) + "</h3><ol>" + G.run.map(function (x) { return "<li>" + TB(x) + "</li>"; }).join("") + "</ol></div>" + rows +
-      '<div class="row"><button class="btn" data-act="home">' + T(U.allCh) + "</button></div>";
+    return "<h2>" + T(G.h) + "</h2>" + paras(G.p, "cap") + '<div class="learn"><h3>' + T(G.runH) + "</h3><ol>" + G.run.map(function (x) { return "<li>" + TB(x) + "</li>"; }).join("") + "</ol></div>" + '<div class="row"><button class="btn" data-act="ws" aria-pressed="' + wsMode + '">' + T(wsMode ? U.wsOff : U.wsOn) + "</button></div>" + rows +
+      '<div class="row"><button class="btn ghost" data-act="home">' + T(U.allCh) + "</button></div>";
   }
 
   /* ---------- glossary ---------- */
@@ -517,7 +534,7 @@
     else if (S.view === "gate" && D.gate) body = '<main class="band"><div class="stage">' + gateV() + "</div></main>";
     else if (S.view === "guide") body = '<main class="band"><div class="stage">' + guideV() + "</div></main>";
     else { S.view = "home"; body = homeV(); }
-    app.innerHTML = top + body + glossHtml();
+    app.innerHTML = top + body + footerV() + glossHtml();
     var el = document.getElementById("anim");
     if (S.view === "ch" && el) {
       var s2 = scr();

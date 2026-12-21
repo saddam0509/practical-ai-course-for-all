@@ -97,8 +97,8 @@ window.TBYT = {
     chaptersHead: {en: "The stories", bn: "গল্পগুলো"},
     chaptersNote: {en: "Start anywhere, but chapter 1 explains the basics the others build on. All people and companies in the stories are made up. The \"This really happened\" boxes are real.",
                    bn: "যেকোনো জায়গা থেকে শুরু করতে পারেন, তবে অধ্যায় ১-এ মূল বিষয়গুলো আছে যার ওপর বাকিগুলো দাঁড়িয়ে। গল্পের সব মানুষ আর প্রতিষ্ঠান কাল্পনিক। \"এটা সত্যিই ঘটেছে\" অংশগুলো সত্য।"},
-    foot: {en: "Free and non-commercial. Your progress is saved only in this browser. Nothing you type is sent anywhere.",
-           bn: "বিনামূল্যে ও অবাণিজ্যিক। আপনার অগ্রগতি শুধু এই ব্রাউজারে সংরক্ষিত থাকে। আপনি যা লেখেন, তা কোথাও পাঠানো হয় না।"},
+    foot: {en: "Your progress is saved only in this browser. Nothing you type is sent anywhere.",
+           bn: "আপনার অগ্রগতি শুধু এই ব্রাউজারেই থাকে। আপনি যা লেখেন, তা কোথাও পাঠানো হয় না।"},
     hero: {
       en: [
         {c: [["AI", 31], ["The", 22], ["My", 9]]},
@@ -238,7 +238,7 @@ window.TBYT = {
     p: [{en: "Use the stories in a class or workshop. Each story takes about 15 minutes alone, or 25 to 30 minutes with discussion.", bn: "ক্লাস বা কর্মশালায় গল্পগুলো ব্যবহার করুন। একা পড়লে প্রতিটি গল্পে প্রায় ১৫ মিনিট, আলোচনাসহ ২৫ থেকে ৩০ মিনিট।"}],
     runH: {en: "How to run a session", bn: "কীভাবে একটি সেশন চালাবেন"},
     run: [
-      {en: "Turn on workshop mode on the home page. Text gets bigger, and the left and right arrow keys move between screens.", bn: "হোম পেজে কর্মশালা মোড চালু করুন। লেখা বড় হবে, আর বাম-ডান অ্যারো কী দিয়ে স্ক্রিন বদলানো যাবে।"},
+      {en: "Turn on workshop mode with the button below. Text gets bigger, and the left and right arrow keys move between screens.", bn: "নিচের বোতাম চেপে কর্মশালা মোড চালু করুন। লেখা বড় হবে, আর বাম-ডান অ্যারো কী দিয়ে স্ক্রিন বদলানো যাবে।"},
       {en: "At each decision, stop. Ask the room to vote by raising hands before you click.", bn: "প্রতিটি সিদ্ধান্তে থামুন। ক্লিক করার আগে হাত তুলে সবাইকে ভোট দিতে বলুন।"},
       {en: "After the result, click \"Try another choice\" to show what the other paths lead to.", bn: "ফলের পরে \"অন্য সিদ্ধান্ত নিয়ে দেখুন\" চেপে অন্য পথের ফল দেখান।"},
       {en: "Use the \"Talk about it\" questions at the end of each story for group discussion.", bn: "প্রতিটি গল্পের শেষে \"আলোচনা করুন\" প্রশ্নগুলো দলীয় আলোচনায় ব্যবহার করুন।"},
