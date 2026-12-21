@@ -139,13 +139,13 @@
   h.about = {
     tag: {en: "About the author", bn: "লেখক পরিচিতি"},
     name: {en: "Md Saddam Hossain", bn: "মোঃ সাদ্দাম হোসেন"},
-    role: {en: "CSE graduate, working in software in Bangladesh", bn: "সিএসই গ্র্যাজুয়েট, বাংলাদেশে সফটওয়্যার নিয়ে কাজ করেন"},
+    role: {en: "Lead Product Manager", bn: "লিড প্রোডাক্ট ম্যানেজার"},
     initials: "SH",
     photo: "assets/author.jpg",
     alt: {en: "Photo of Md Saddam Hossain", bn: "মোঃ সাদ্দাম হোসেনের ছবি"},
     p: [
-      {en: "Hi, I'm Sadi. While hiring developers, I kept meeting people whose AI tools were stronger than their basics. I made this course so anyone can close that gap, and I keep it free.", bn: "আমি সাদি। ডেভেলপার নিয়োগ দিতে গিয়ে বারবার দেখেছি, অনেকের হাতে AI টুল দারুণ, কিন্তু বেসিক নড়বড়ে। সেই ফাঁকটা পূরণ করতেই এই কোর্স বানিয়েছি, আর সবার জন্য ফ্রি রেখেছি।"},
-      {en: "Found a mistake, or want to use the course with your class or team? Send me a message on LinkedIn.", bn: "কোথাও ভুল চোখে পড়লে, কিংবা ক্লাসে বা অফিসের টিমে কোর্সটা চালাতে চাইলে LinkedIn-এ একটা মেসেজ দিন।"}
+      {en: "Hi, I'm Sadi. I have worked in software for more than 12 years, and I now build AI-based solutions at a software company. While hiring developers, I kept meeting people whose AI tools were stronger than their basics. I made this course so anyone can close that gap, and I keep it free.", bn: "আমি সাদি। ১২ বছরেরও বেশি সময় ধরে সফটওয়্যার নিয়ে কাজ করছি, এখন একটা সফটওয়্যার কোম্পানিতে AI-ভিত্তিক সমাধান বানাচ্ছি। ডেভেলপার নিয়োগ দিতে গিয়ে বারবার দেখেছি, অনেকের হাতে AI টুল দারুণ, কিন্তু বেসিক নড়বড়ে। সেই ফাঁকটা পূরণ করতেই এই কোর্স বানিয়েছি, আর সবার জন্য ফ্রি রেখেছি।"},
+      {en: "Have feedback or an opinion to share, or want to use the course with your class or team? Send me a message on LinkedIn.", bn: "কোর্স নিয়ে কোনো মতামত বা পরামর্শ থাকলে, কিংবা ক্লাসে বা অফিসের টিমে কোর্সটা চালাতে চাইলে LinkedIn-এ একটা মেসেজ দিন।"}
     ],
     url: "https://www.linkedin.com/in/md-saddam-hossain-05091991/",
     btn: {en: "Message me on LinkedIn", bn: "LinkedIn-এ মেসেজ দিন"},
