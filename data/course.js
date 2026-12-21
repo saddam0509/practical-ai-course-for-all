@@ -138,11 +138,11 @@
   };
   h.about = {
     tag: {en: "About the author", bn: "লেখক পরিচিতি"},
-    name: {en: "Md Saddam Hossain", bn: "মোঃ সাদ্দাম হোসেন"},
+    name: {en: "Md Saddam Hossain", bn: "মোঃ সাদ্দাম হোসাইন"},
     role: {en: "Lead Product Manager", bn: "লিড প্রোডাক্ট ম্যানেজার"},
     initials: "SH",
     photo: "assets/author.jpg",
-    alt: {en: "Photo of Md Saddam Hossain", bn: "মোঃ সাদ্দাম হোসেনের ছবি"},
+    alt: {en: "Photo of Md Saddam Hossain", bn: "মোঃ সাদ্দাম হোসাইনের ছবি"},
     p: [
       {en: "Hi, I'm Sadi. I have worked in software for more than 12 years, and I now build AI-based solutions at a software company. While hiring developers, I kept meeting people whose AI tools were stronger than their basics. I made this course so anyone can close that gap, and I keep it free.", bn: "আমি সাদি। ১২ বছরেরও বেশি সময় ধরে সফটওয়্যার নিয়ে কাজ করছি, এখন একটা সফটওয়্যার কোম্পানিতে AI-ভিত্তিক সমাধান বানাচ্ছি। ডেভেলপার নিয়োগ দিতে গিয়ে বারবার দেখেছি, অনেকের হাতে AI টুল দারুণ, কিন্তু বেসিক নড়বড়ে। সেই ফাঁকটা পূরণ করতেই এই কোর্স বানিয়েছি, আর সবার জন্য ফ্রি রেখেছি।"},
     ],
@@ -162,7 +162,7 @@
     issue: {en: "Report a problem", bn: "সমস্যা জানান"},
     linksH: {en: "Links", bn: "লিংক"},
     license: {en: "Code: {mit}. Lessons: {cc}.", bn: "কোড: {mit}। অধ্যায়গুলো: {cc}।"},
-    madeBy: {en: "Made by Md Saddam Hossain", bn: "বানিয়েছেন মোঃ সাদ্দাম হোসেন"}
+    madeBy: {en: "Made by Md Saddam Hossain", bn: "বানিয়েছেন মোঃ সাদ্দাম হোসাইন"}
   };
 
   D.parts = [
