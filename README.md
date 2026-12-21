@@ -1,10 +1,37 @@
-# Practical AI Course
+<div align="center">
 
-**▶ Start the course: [practical-ai-course-for-all.hossain-saddam.workers.dev](https://practical-ai-course-for-all.hossain-saddam.workers.dev)**
+# Practical AI Course · প্র্যাকটিক্যাল AI কোর্স
 
-A free, interactive course in English and Bangla (প্র্যাকটিক্যাল AI কোর্স) on using AI well: how to ask it clearly, how to check what it tells you, and, if you write code, how to build real software with AI while you stay in control.
+**Ask well. Check what you get. Stay in control.**
+A free, interactive course in English and Bangla on using AI well: how to ask it clearly, how to check what it tells you, and, if you write code, how to build real software with AI while you stay in control.
+
+Story-based chapters · English and বাংলা · No sign-up · Works on a phone · For classrooms and workshops too
+
+**▶ Start the course: [practical-ai-course-for-all.pages.dev](https://practical-ai-course-for-all.pages.dev/)**
+
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![Lessons: CC BY-SA 4.0](https://img.shields.io/badge/lessons-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE-CONTENT.md)
+![No build step](https://img.shields.io/badge/build-none-brightgreen.svg)
+
+<img src="docs/screenshots/home.png" alt="Course home page with the title, the start buttons and an animation of AI picking the next word" width="860">
+
+</div>
+
+## What it is
 
 No lectures. Every chapter is a short real-life story where you make the calls and see what happens: you write prompts, check claims against sources, decide what to share and choose what to do next.
+
+It's a static site with no build step and no accounts. Progress is saved only in the learner's own browser.
+
+## Screenshots
+
+| A real-life story to start | Build the prompt piece by piece |
+|---|---|
+| <img src="docs/screenshots/story.png" alt="Chapter 1.2: Mitu's father asks for a Facebook post, and AI writes a generic one"> | <img src="docs/screenshots/prompt-lab.png" alt="Prompt lab: adding the goal and the facts to an ask and watching the answer change"> |
+| **See what your choice leads to** | **Part 3: one API, two apps** |
+| <img src="docs/screenshots/feedback.png" alt="Feedback after a decision, marking what the AI needed and what it didn't"> | <img src="docs/screenshots/part3.png" alt="Chapter 3.10: a team chat and a terminal showing the same data on two screens"> |
+| **The basics test** before Part 3 | **On a phone, in Bangla** |
+| <img src="docs/screenshots/basics-test.png" alt="The basics test with topic chips and a Git question"> | <img src="docs/screenshots/mobile.png" alt="The course home page in Bangla on a narrow phone screen" width="300"> |
 
 ## Who it's for
 
@@ -33,7 +60,7 @@ Progress is saved in the browser's local storage, so nothing leaves the learner'
 
 ## Hosting
 
-The site is hosted on Cloudflare (a Worker that serves static files), deployed from the `main` branch. `wrangler.jsonc` holds the settings, and `.assetsignore` keeps the tests, package files and docs off the live site. There is no build step.
+The live site is on Cloudflare Pages at [practical-ai-course-for-all.pages.dev](https://practical-ai-course-for-all.pages.dev/), deployed from the `main` branch. There is no build step: the repository root is the site. `wrangler.jsonc` and `.assetsignore` hold the settings for a Cloudflare Worker deploy, and `.assetsignore` keeps the tests, package files and docs off it.
 
 ## Run the tests
 
@@ -53,6 +80,7 @@ The tests play every chapter on its best and worst path in both languages, check
 - `data/chNN.js`: one file per chapter. `ch01` to `ch20` are the original stories, placed in Parts 1 and 2 (the course map in `data/course.js` gives each one its number), `ch102` to `ch109` are the rest of Part 1, `ch202` is chapter 2.2, and `ch301` to `ch324` are Part 3.
 - `data/gate.js`: the basics test before Part 3.
 - `tests/`: automated checks (run with Node.js and jsdom).
+- `docs/screenshots/`: the pictures in this README.
 
 ## Contributing
 
