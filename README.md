@@ -1,8 +1,8 @@
 # Practical AI Course
 
-A free, interactive course in English and Bangla (প্র্যাকটিক্যাল AI কোর্স) on using AI well: how to ask it clearly, how to check what it tells you, and, if you write code, how to build real software with AI while you stay in control.
+**▶ Start the course: [practical-ai-course-for-all.hossain-saddam.workers.dev](https://practical-ai-course-for-all.hossain-saddam.workers.dev)**
 
-**Live site:** https://practical-ai-course-for-all.hossain-saddam.workers.dev
+A free, interactive course in English and Bangla (প্র্যাকটিক্যাল AI কোর্স) on using AI well: how to ask it clearly, how to check what it tells you, and, if you write code, how to build real software with AI while you stay in control.
 
 No lectures. Every chapter is a short real-life story where you make the calls and see what happens: you write prompts, check claims against sources, decide what to share and choose what to do next.
 
