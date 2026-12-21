@@ -137,16 +137,19 @@
     btn: {en: "Start chapter 1.1", bn: "অধ্যায় ১.১ শুরু করুন"}
   };
   h.about = {
-    tag: {en: "Who made this", bn: "কোর্সটা কে বানিয়েছে"},
-    h: {en: "Hi, I'm Sadi", bn: "হ্যালো, আমি সাদি"},
+    tag: {en: "About the author", bn: "লেখক পরিচিতি"},
+    name: {en: "Md Saddam Hossain", bn: "মোঃ সাদ্দাম হোসেন"},
+    role: {en: "CSE graduate, working in software in Bangladesh", bn: "সিএসই গ্র্যাজুয়েট, বাংলাদেশে সফটওয়্যার নিয়ে কাজ করেন"},
     initials: "SH",
+    photo: "",
+    alt: {en: "Photo of Md Saddam Hossain", bn: "মোঃ সাদ্দাম হোসেনের ছবি"},
     p: [
-      {en: "I'm Md Saddam Hossain, a CSE graduate working in software in Bangladesh. I built this course because I kept meeting developers whose AI tools were stronger than their basics, and I wanted a free way to fix that.", bn: "আমি মোঃ সাদ্দাম হোসেন, সিএসই গ্র্যাজুয়েট, বাংলাদেশে সফটওয়্যার নিয়ে কাজ করি। বারবার দেখেছি, অনেক ডেভেলপারের হাতের AI টুল যতটা শক্তিশালী, তাদের বেসিক ততটা মজবুত না। ফ্রিতে এর একটা সমাধান দিতে চেয়েছি, সেখান থেকেই এই কোর্স।"},
-      {en: "If it helped you, if you found a mistake, or if you'd like to use it with your class or team, I'd be glad to hear from you.", bn: "কোর্সটা কাজে লাগলে, কোনো ভুল চোখে পড়লে, কিংবা আপনার ক্লাসে বা টিমে ব্যবহার করতে চাইলে আমাকে জানাবেন। খুশি হব।"}
+      {en: "Hi, I'm Sadi. While hiring developers, I kept meeting people whose AI tools were stronger than their basics. I made this course so anyone can close that gap, and I keep it free.", bn: "আমি সাদি। ডেভেলপার নিয়োগ দিতে গিয়ে বারবার দেখেছি, অনেকের হাতে AI টুল দারুণ, কিন্তু বেসিক নড়বড়ে। সেই ফাঁকটা পূরণ করতেই এই কোর্স বানিয়েছি, আর সবার জন্য ফ্রি রেখেছি।"},
+      {en: "Found a mistake, or want to use the course with your class or team? Send me a message on LinkedIn.", bn: "কোথাও ভুল চোখে পড়লে, কিংবা ক্লাসে বা অফিসের টিমে কোর্সটা চালাতে চাইলে LinkedIn-এ একটা মেসেজ দিন।"}
     ],
     url: "https://www.linkedin.com/in/md-saddam-hossain-05091991/",
-    btn: {en: "Connect on LinkedIn", bn: "LinkedIn-এ যোগাযোগ করুন"},
-    note: {en: "Opens LinkedIn in a new tab.", bn: "LinkedIn খুলবে নতুন ট্যাবে।"}
+    btn: {en: "Message me on LinkedIn", bn: "LinkedIn-এ মেসেজ দিন"},
+    newtab: {en: "(opens in a new tab)", bn: "(নতুন ট্যাবে খুলবে)"}
   };
 
   D.parts = [
