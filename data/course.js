@@ -141,7 +141,7 @@
     name: {en: "Md Saddam Hossain", bn: "মোঃ সাদ্দাম হোসেন"},
     role: {en: "CSE graduate, working in software in Bangladesh", bn: "সিএসই গ্র্যাজুয়েট, বাংলাদেশে সফটওয়্যার নিয়ে কাজ করেন"},
     initials: "SH",
-    photo: "",
+    photo: "assets/author.jpg",
     alt: {en: "Photo of Md Saddam Hossain", bn: "মোঃ সাদ্দাম হোসেনের ছবি"},
     p: [
       {en: "Hi, I'm Sadi. While hiring developers, I kept meeting people whose AI tools were stronger than their basics. I made this course so anyone can close that gap, and I keep it free.", bn: "আমি সাদি। ডেভেলপার নিয়োগ দিতে গিয়ে বারবার দেখেছি, অনেকের হাতে AI টুল দারুণ, কিন্তু বেসিক নড়বড়ে। সেই ফাঁকটা পূরণ করতেই এই কোর্স বানিয়েছি, আর সবার জন্য ফ্রি রেখেছি।"},
