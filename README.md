@@ -2,7 +2,7 @@
 
 A free, interactive course in English and Bangla (প্র্যাকটিক্যাল AI কোর্স) on using AI well: how to ask it clearly, how to check what it tells you, and, if you write code, how to build real software with AI while you stay in control.
 
-**Live site:** _coming soon on Cloudflare Pages (address to be added here)_
+**Live site:** https://practical-ai-course-for-all.hossain-saddam.workers.dev
 
 No lectures. Every chapter is a short real-life story where you make the calls and see what happens: you write prompts, check claims against sources, decide what to share and choose what to do next.
 
@@ -30,6 +30,10 @@ It is a static site with no build step.
 - run `npm start` and open the address it prints (needs Node.js).
 
 Progress is saved in the browser's local storage, so nothing leaves the learner's device.
+
+## Hosting
+
+The site is hosted on Cloudflare (a Worker that serves static files), deployed from the `main` branch. `wrangler.jsonc` holds the settings, and `.assetsignore` keeps the tests, package files and docs off the live site. There is no build step.
 
 ## Run the tests
 

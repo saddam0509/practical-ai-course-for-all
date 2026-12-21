@@ -1,0 +1,12 @@
+# Files in the repository that are not part of the website.
+.git
+.gitignore
+.assetsignore
+.wrangler
+node_modules
+tests
+package.json
+package-lock.json
+wrangler.jsonc
+*.md
+LICENSE
