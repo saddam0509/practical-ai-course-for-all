@@ -1,7 +1,7 @@
 // Checks the course's newer pieces: the builder and contract animations, and the basics test.
 const {JSDOM,VirtualConsole}=require('jsdom');const fs=require('fs');const path=require('path');const root=path.join(__dirname,'..');
 function make(lang){let html=fs.readFileSync(root+'/index.html','utf8');
-  html=html.replace(/<script src="([^"]+)"><\/script>/g,(m,p)=>'<script>'+fs.readFileSync(root+'/'+p,'utf8')+'<\/script>');
+  html=html.replace(/<script src="([^"]+)"><\/script>/g,(m,p)=>'<script>'+fs.readFileSync(root+'/'+p.split('?')[0],'utf8')+'<\/script>');
   const errors=[];const vc=new VirtualConsole();vc.on('jsdomError',e=>errors.push(e.message));
   const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.test/',virtualConsole:vc,pretendToBeVisual:true,beforeParse(w){w.scrollTo=()=>{};w.print=()=>{};w.localStorage.setItem('atb1.lang',JSON.stringify(lang));}});
   return {dom,errors};}

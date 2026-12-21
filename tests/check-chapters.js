@@ -2,7 +2,7 @@ const {JSDOM,VirtualConsole}=require('jsdom');const fs=require('fs');
 const path=require('path');const root=path.join(__dirname,'..');
 function make(store){
   let html=fs.readFileSync(root+'/index.html','utf8');
-  html=html.replace(/<script src="([^"]+)"><\/script>/g,(m,p)=>'<script>'+fs.readFileSync(root+'/'+p,'utf8')+'<\/script>');
+  html=html.replace(/<script src="([^"]+)"><\/script>/g,(m,p)=>'<script>'+fs.readFileSync(root+'/'+p.split('?')[0],'utf8')+'<\/script>');
   const errors=[];const vc=new VirtualConsole();vc.on('jsdomError',e=>errors.push(e.message+' '+(e.detail&&e.detail.stack||'')));vc.on('error',e=>errors.push(String(e)));
   const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.test/',virtualConsole:vc,pretendToBeVisual:true,beforeParse(w){w.scrollTo=()=>{};w.print=()=>{};if(store)for(const k in store)w.localStorage.setItem(k,store[k]);}});
   return {dom,errors};

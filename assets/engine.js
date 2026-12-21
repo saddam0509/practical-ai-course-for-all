@@ -343,7 +343,7 @@
       var ab = h.about;
       var face = ab.photo ? '<img class="avatar" src="' + esc(ab.photo) + '" alt="' + T(ab.alt) + '" width="112" height="112" loading="lazy" decoding="async">' : '<div class="avatar" aria-hidden="true">' + esc(ab.initials) + "</div>";
       var inIcon = '<svg class="li" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.05c.53-1 1.83-1.8 3.77-1.8 4.03 0 4.78 2.5 4.78 5.8v5.5h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6v4.98H9.5z"/></svg>';
-      b += '<section class="band alt"><div class="wrap"><div class="author"><div class="author-head">' + face + '<div><p class="tag">' + T(ab.tag) + "</p><h2>" + T(ab.name) + '</h2><p class="role">' + T(ab.role) + "</p></div></div>" + '<div class="author-body">' + paras(ab.p) + '<a class="btn li-btn" href="' + esc(ab.url) + '" target="_blank" rel="noopener noreferrer">' + inIcon + "<span>" + T(ab.btn) + '</span><span class="vh">' + T(ab.newtab) + "</span></a></div></div></div></section>";
+      b += '<section class="band alt"><div class="wrap"><div class="author"><div class="author-head">' + face + '<div><p class="tag">' + T(ab.tag) + "</p><h2>" + T(ab.name || ab.h) + "</h2>" + (ab.role ? '<p class="role">' + T(ab.role) + "</p>" : "") + "</div></div>" + '<div class="author-body">' + paras(ab.p) + '<a class="btn li-btn" href="' + esc(ab.url) + '" target="_blank" rel="noopener noreferrer">' + inIcon + "<span>" + T(ab.btn) + '</span><span class="vh">' + T(ab.newtab) + "</span></a></div></div></div></section>";
     }
     return b;
   }

@@ -1,5 +1,5 @@
 const {JSDOM,VirtualConsole}=require('jsdom');const fs=require('fs');const path=require('path');const root=path.join(__dirname,'..');
-let html=fs.readFileSync(root+'/index.html','utf8');html=html.replace(/<script src="([^"]+)"><\/script>/g,(m,p)=>'<script>'+fs.readFileSync(root+'/'+p,'utf8')+'<\/script>');
+let html=fs.readFileSync(root+'/index.html','utf8');html=html.replace(/<script src="([^"]+)"><\/script>/g,(m,p)=>'<script>'+fs.readFileSync(root+'/'+p.split('?')[0],'utf8')+'<\/script>');
 for(const lang of ['en','bn']){
 const vc=new VirtualConsole();vc.on('jsdomError',e=>console.log('JSERR',e.message));
 const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.test/',virtualConsole:vc,beforeParse(w){w.scrollTo=()=>{};w.print=()=>{};w.localStorage.setItem('atb1.lang',JSON.stringify(lang));w.localStorage.setItem('atb1.done',JSON.stringify(Object.fromEntries(fs.readdirSync(root+'/data').filter(f=>/^ch\d+\.js$/.test(f)).map(f=>parseInt(f.slice(2))).map(n=>[n,{ask:80,check:60,protect:90,decide:100,avg:82}]))));}});
