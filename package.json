@@ -1,0 +1,14 @@
+{
+  "name": "practical-ai-course",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practical AI Course: a free, interactive course in English and Bangla on asking AI well, checking what it says, and building software with it under control.",
+  "license": "MIT",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "node tests/check-chapters.js && node tests/check-views.js && node tests/check-new.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}
