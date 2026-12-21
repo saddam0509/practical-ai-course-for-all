@@ -1,0 +1,14 @@
+{
+  "name": "Practical AI Course · প্র্যাকটিক্যাল AI কোর্স",
+  "short_name": "Practical AI",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e141c",
+  "theme_color": "#13233a",
+  "icons": [
+    {"src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml"},
+    {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

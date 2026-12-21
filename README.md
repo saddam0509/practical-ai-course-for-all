@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/icon.svg" width="96" alt="The course icon: a chat bubble with a check mark">
+
 # Practical AI Course · প্র্যাকটিক্যাল AI কোর্স
 
 **Ask well. Check what you get. Stay in control.**
