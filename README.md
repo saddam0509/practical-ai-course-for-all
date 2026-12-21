@@ -1,0 +1,1 @@
+# practical-ai-course-for-all
